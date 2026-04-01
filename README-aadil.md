@@ -1,4 +1,4 @@
-#You have reached Aadil Farooqui's README
+# You have reached Aadil Farooqui's README
 
 I am a first-year Biochemistry and Molecular Biology major @ UC Davis.
 
